@@ -1,0 +1,8 @@
+area_id,area_name,area_type,core_gta,notes
+toronto,City of Toronto,single-tier municipality,true,Homelessness service manager and municipality
+peel,Regional Municipality of Peel,upper-tier municipality,true,Includes Brampton Mississauga and Caledon
+york,Regional Municipality of York,upper-tier municipality,true,Includes nine lower-tier municipalities
+durham,Regional Municipality of Durham,upper-tier municipality,true,Includes eight lower-tier municipalities
+halton,Regional Municipality of Halton,upper-tier municipality,true,Includes Burlington Halton Hills Milton and Oakville
+hamilton,City of Hamilton,single-tier municipality,false,Optional comparison area
+
