@@ -1,0 +1,43 @@
+# Acquisition registry adapted from GeoCANOE's residential and NRN modules.
+# Mutable publisher endpoints are captured as immutable local snapshots.
+
+[sources.statcan_population_2021]
+directory = "statcan_population/2021.0.0"
+url = "https://www150.statcan.gc.ca/n1/tbl/csv/98100015-eng.zip"
+archive = "98100015-eng.zip"
+files = ["98100015.csv", "98100015_MetaData.csv"]
+publisher = "Statistics Canada"
+licence = "Statistics Canada Open Licence"
+release = "2021 Census, table 98-10-0015-01"
+
+[sources.statcan_da_2021]
+directory = "statcan_da/2021.0.0"
+url = "https://data.source.coop/dataforcanada/d4c-datapkg-statistical/archive/statcan/boundaries/2021/lda_000b21a_e.zip"
+official_url = "https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/files-fichiers/lda_000b21a_e.zip"
+archive = "lda_000b21a_e.zip"
+files = ["lda_000b21a_e.shp", "lda_000b21a_e.shx", "lda_000b21a_e.dbf", "lda_000b21a_e.prj"]
+optional_files = ["lda_000b21a_e.cpg", "lda_000b21a_e.xml"]
+legacy_archive = "data/raw/geography/statcan/lda_000b21a_e.zip"
+publisher = "Statistics Canada"
+licence = "Statistics Canada Open Licence"
+release = "2021 cartographic DA boundaries"
+
+[sources.mohserlo]
+directory = "mohserlo/initial"
+url = "https://ws.gisetl.lrc.gov.on.ca/fmedatadownload/Packages/MOHSERLO.zip"
+archive = "MOHSERLO.zip"
+files = ["MOHSERLO.zip"]
+legacy_archive = "data/raw/services/mohserlo/MOHSERLO.zip"
+publisher = "Government of Ontario"
+licence = "Open Government Licence Ontario"
+release = "Initial locally captured snapshot; publisher endpoint is mutable"
+
+[sources.nrn_ontario_2024]
+directory = "nrn/2024.0.0/ON"
+url = "https://geo.statcan.gc.ca/nrn_rrn/on/nrn_rrn_on_GPKG.zip"
+official_url = "https://open.canada.ca/data/en/dataset/3d282116-e556-400c-9306-ca1a3cada77f"
+archive = "nrn_rrn_on_GPKG.zip"
+files = ["NRN_ON_18_0_GPKG_en.gpkg"]
+publisher = "Statistics Canada / Natural Resources Canada"
+licence = "Open Government Licence Canada; see source catalogue"
+release = "Ontario NRN release 18.0 (2024 cache vintage; exact filename required)"

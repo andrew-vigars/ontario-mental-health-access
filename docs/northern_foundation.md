@@ -1,5 +1,11 @@
 # Northern Ontario descriptive service foundation
 
+> Historical foundation workflow. The active medallion build now uses
+> independent local bronze snapshots; see [bronze acquisition](bronze_acquisition.md)
+> and [lakehouse](lakehouse.md). The compatibility script below retains the
+> original external-cache layout only for reproducing legacy outputs.
+> The active service definition is documented in [core service scope](service_scope.md).
+
 This separate, non-optimization study area leaves existing GTA work unchanged.
 All inputs already exist locally; no external acquisition or cache modification
 is required.
