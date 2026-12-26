@@ -1,0 +1,26 @@
+program_id,days,start,end,schedule_kind,evidence_date,source_url,notes
+NBP01,all,00:00,24:00,service_hours,2026-12-26,https://nbrhc.on.ca/programs-services/mental-health-programs-services/mental-health-addictions/withdrawal-management-program/,Screening required; not immediate admission
+NBP02,all,00:00,24:00,operational_hours,2026-12-26,https://nbrhc.on.ca/programs-services/mental-health-programs-services/mental-health-addictions/,Inpatient operation only
+NBP07,Mon|Tue|Wed|Thu|Fri,08:30,16:30,directory_hours,2026-12-26,https://211ontario.ca/service/86318982/north-bay-regional-health-centre-north-bay-and-area-rapid-access-addiction-medicine-clinic/,Clinic hours from 211; provider confirms walk-in
+NBP11,Mon|Tue|Wed|Thu|Fri,08:00,16:00,program_hours,2026-12-26,https://nbd.cmha.ca/programs-services/centres/,Peer Connections
+NBP12,Mon|Wed|Thu|Fri,08:30,16:30,directory_hours,2026-12-26,https://connect.northeasthealthline.ca/Services/NorthEastCSS/Display/165265/ChildYouth_Community_Treatment_Program/,Directory program hours; referral and age criteria
+NBP12,Tue,08:30,20:00,directory_hours,2026-12-26,https://connect.northeasthealthline.ca/Services/NorthEastCSS/Display/165265/ChildYouth_Community_Treatment_Program/,Directory program hours; referral and age criteria
+NBP13,,,,conflicting_schedule,2026-12-26,https://www.northeasthealthline.ca/displayservice.aspx?id=165267,Conflicts with https://connect.northeasthealthline.ca/Services/Display/165267/Indigenous_Community_Treatment_Program on weekday closing time; held unknown pending confirmation
+NBP15,all,00:00,24:00,service_hours,2026-12-26,https://dnssab.ca/housing-services/northern-pines/,Integrated shelter 24-hour operation; not live space
+NBP17,all,00:00,24:00,staffing_not_intake_hours,2026-12-26,https://www.crisiscentre-nb.on.ca/services-and-programs/shelter-four-elms/,24-hour staffing does not prove intake windows
+NBP18,Mon|Tue|Wed|Thu|Fri,07:00,12:00,clinic_office_hours,2026-12-26,https://canatc.ca/company/locations/north-bay/,Clinic office hours; not pharmacy hours; conditional intake
+NBP18,Mon|Tue|Wed|Thu|Fri,12:30,15:00,clinic_office_hours,2026-12-26,https://canatc.ca/company/locations/north-bay/,Clinic office hours; not pharmacy hours; conditional intake
+NBP18,Sat|Sun,09:00,12:00,clinic_office_hours,2026-12-26,https://canatc.ca/company/locations/north-bay/,Clinic office hours; not pharmacy hours; conditional intake
+NBP19,Mon|Tue|Wed|Thu,08:00,16:30,directory_hours,2026-12-26,https://www.northeasthealthline.ca/displayservice.aspx?id=153938,Appointment only
+NBP19,Fri,08:00,14:30,directory_hours,2026-12-26,https://www.northeasthealthline.ca/displayservice.aspx?id=153938,Appointment only
+NBP20,Mon|Tue|Wed|Thu|Fri,07:30,16:00,directory_hours,2026-12-26,https://www.northeasthealthline.ca/displayservice.aspx?id=152527,Walk-in or appointment; clinician availability unknown
+NBP22,Mon|Tue|Wed|Thu|Fri,08:30,12:00,program_hours,2026-12-26,https://aidsnorthbay.ca/harm-reduction/,Supplies and outreach program
+NBP22,Mon|Tue|Wed|Thu,13:00,16:00,program_hours,2026-12-26,https://aidsnorthbay.ca/harm-reduction/,Supplies and outreach program
+NBP22,Fri,13:00,15:30,program_hours,2026-12-26,https://aidsnorthbay.ca/harm-reduction/,Supplies and outreach program
+NBP23,Mon|Wed|Fri,08:30,16:20,program_hours,2026-12-26,https://www.myhealthunit.ca/our-services/needle-syringe-program/,Published program-specific times
+NBP23,Tue,08:30,17:50,program_hours,2026-12-26,https://www.myhealthunit.ca/our-services/needle-syringe-program/,Published program-specific times
+NBP23,Thu,08:30,18:50,program_hours,2026-12-26,https://www.myhealthunit.ca/our-services/needle-syringe-program/,Published program-specific times
+NBP26,Mon|Wed|Fri,08:30,16:30,agency_office_hours,2026-12-26,https://connect.northeasthealthline.ca/Services/NorthEastCSS/Display/90907/North_Bay,General agency hours; not program-specific intake hours
+NBP26,Tue|Thu,08:30,19:00,agency_office_hours,2026-12-26,https://connect.northeasthealthline.ca/Services/NorthEastCSS/Display/90907/North_Bay,General agency hours; not program-specific intake hours
+NBP27,all,00:00,24:00,staffing_not_intake_hours,2026-12-26,https://nbifc.org/programs/suswin-village/,Resident support only
+NBP29,all,00:00,24:00,operational_hours,2026-12-26,https://nbrhc.on.ca/programs-services/mental-health-programs-services/mental-health-addictions/safe-beds/,Bed site unconfirmed; service operating hours only

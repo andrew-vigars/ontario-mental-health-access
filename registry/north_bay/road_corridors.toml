@@ -1,0 +1,10 @@
+# Snapshot-specific local planning rules supplied by Andrew (2026-12-26).
+# IDs are from the existing North Bay OSM snapshot; refresh requires review.
+# The only numbered Highway 11 exception is the named Algonquin Avenue
+# corridor from the bypass junction up to McKeown/Airport.
+urban_11_way_ids = [135832098, 135832099, 135837086, 135837087, 135837088, 135837089, 135837091, 135837093, 135837094, 340767374, 453622038]
+lakeshore_beyond_premier_way_ids = [34734875, 34735194, 34735195, 34735395, 34736256, 34736547, 34736749, 34739987, 34741589, 34742085, 135754597, 135754598, 135754599, 135754600, 135754601, 388305101, 388305103, 1562174531]
+premier_lakeshore_node_id = 404866039
+mckeown_airport_node_ids = [1491009297, 1491009298]
+chippewa_bridge_way_id = 159326555
+source = "User-supplied local knowledge; matched to existing OSM ways and junctions, not a field safety audit."

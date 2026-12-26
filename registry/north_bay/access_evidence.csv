@@ -1,0 +1,13 @@
+program_id,access_class,hours_evidence,schedule_kind,evidence_date,source_url,notes
+NBP01,screened_self_referral,24/7,service_hours,2026-12-26,https://nbrhc.on.ca/programs-services/mental-health-programs-services/mental-health-addictions/withdrawal-management-program/,Voluntary self-referral but suitability screening by phone; no guarantee of immediate admission
+NBP07,direct_or_phone,Unknown,unknown,2026-12-26,https://nbrhc.on.ca/programs-services/mental-health-programs-services/mental-health-addictions/outpatient-mental-health-clinic/,Walk-ins encouraged; exact clinic hours not on cited page
+NBP11,direct_or_self_referral,Mon-Fri 08:00-16:00,program_hours,2026-12-26,https://nbd.cmha.ca/programs-services/centres/,Self-referral and registration available
+NBP17,direct_or_phone,24/7 staffing,staffing_not_intake_hours,2026-12-26,https://www.crisiscentre-nb.on.ca/services-and-programs/shelter-four-elms/,Public door or call for people experiencing homelessness; published staffing is not live bed availability
+NBP18,conditional_intake,Mon-Fri 07:00-15:00 (12:00-12:30 closed); Sat-Sun 09:00-12:00,office_hours,2026-12-26,https://canatc.ca/company/locations/north-bay/,Distinguish clinic and pharmacy hours
+NBP19,appointment,Mon-Thu 08:00-16:30; Fri 08:00-14:30,directory_hours,2026-12-26,https://www.northeasthealthline.ca/displayservice.aspx?id=153938/,Appointment only; directory evidence rather than operator confirmation
+NBP20,direct_or_appointment,Mon-Fri 07:30-16:00,directory_hours,2026-12-26,https://www.northeasthealthline.ca/displayservice.aspx?id=152527,Directory evidence; verify clinician availability
+NBP22,direct,Mon-Thu 08:30-12:00 and 13:00-16:00; Fri 08:30-12:00 and 13:00-15:30; Sat-Sun closed,program_hours,2026-12-26,https://aidsnorthbay.ca/harm-reduction/,Supplies available without health card or ID
+NBP24,agency_referral,Unknown,unknown,2026-12-26,https://dnssab.ca/en/housing-services/homelessness-prevention/,Referral through Coordinated Access Nipissing agencies; not a direct walk-in endpoint
+NBP27,screened_residential,24/7 resident support,staffing_not_intake_hours,2026-12-26,https://nbifc.org/programs/suswin-village/,Application and screening; not unrestricted walk-in
+NBP29,referral_location_unconfirmed,24/7,service_hours,2026-12-26,https://nbrhc.on.ca/programs-services/mental-health-programs-services/mental-health-addictions/safe-beds/,King Street contact address is documented; bed-site and access pathway remain unconfirmed
+NBP31,screened_residential,Vacancy-based applications,unknown,2026-12-26,https://nbd.cmha.ca/programs-services/supportive-treatment/,Age 16+ and self-referral possible when applications issued; residential address not established
