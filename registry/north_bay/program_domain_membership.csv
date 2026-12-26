@@ -1,0 +1,33 @@
+program_id,domain_membership,rationale
+NBP01,A,Withdrawal management
+NBP02,M,Acute psychiatric care
+NBP03,M,Child and adolescent psychiatric care
+NBP04,M,Psychiatric crisis consultations
+NBP05,M,Outpatient mental health care
+NBP06,A|M,Outpatient addictions treatment described as support for substance use and mental health challenges
+NBP07,A,Rapid addiction medicine
+NBP08,A,Residential addiction treatment
+NBP09,A|H,Addiction-specific supportive housing program
+NBP10,,Reception and navigation only; program-specific domain not established
+NBP11,A|M,Peer support explicitly for mental health and substance use challenges
+NBP12,A,Child and youth addictions community treatment
+NBP13,A,Indigenous addictions community treatment
+NBP14,A|M,Provider documents mental health and addiction supports
+NBP15,H,Emergency shelter and housing navigation; clinical treatment not established at site
+NBP16,H,Transitional housing
+NBP17,H,Emergency shelter
+NBP18,A,Opioid agonist treatment
+NBP19,A|M,Directory describes addiction and mental health treatment including concurrent disorders
+NBP20,A|M,Directory explicitly describes addiction treatment and concurrent psychiatric treatment
+NBP21,A,Addiction treatment clinic
+NBP22,A,Harm reduction supplies and outreach
+NBP23,A,Needle syringe program
+NBP24,H,Homelessness prevention and housing navigation
+NBP26,M,Child and youth mental health
+NBP27,H,Transitional housing; independent clinical services at this residential site not established
+NBP28,H,Mobile homelessness outreach
+NBP29,M,Crisis stabilization; location unconfirmed
+NBP30,H,Transitional housing; restricted location
+NBP31,A,Residential supportive addiction recovery
+NBP32,H,Supportive housing; separate clinical services not confirmed
+NBP33,H,Specialized supportive housing

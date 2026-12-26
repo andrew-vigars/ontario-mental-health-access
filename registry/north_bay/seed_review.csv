@@ -1,0 +1,19 @@
+ogf_id,disposition,facility_id,evidence_url,notes
+321786573,program_candidate_pending,,https://connexontario.ca/program-details/?slug=north-residential-supportive-treatment-program-38703,Potential supportive residential program; confirm current site and access model; not a public walking endpoint
+321786578,unresolved,,,No confirmed current named program at this source address in first-pass review
+321786583,site_documented,NB04,https://nbd.cmha.ca/contact-us/,Public reception and support site; program-level detail limited
+321786579,unresolved,,,No confirmed current named program at this source address in first-pass review
+321786580,unresolved,,,No confirmed current named program at this source address in first-pass review
+321788666,unresolved,,,No confirmed current named program at this source address in first-pass review
+321786572,site_documented,NB03,https://211ontario.ca/service/68311469/canadian-mental-health-association-north-bay-and-district-residential-recovery-program/,Residential treatment and supportive housing program access documented
+321786574,administration_excluded,,https://nbd.cmha.ca/contact-us/,Provider identifies this administrative office as not open to the public
+321786581,unresolved,,,No confirmed current named program at this source address in first-pass review
+321786577,unresolved,,,No confirmed current named program at this source address in first-pass review
+321786575,unresolved,,,No confirmed current named program at this source address in first-pass review
+321786042,site_documented,NB06,https://www.northeasthealthline.ca/displayservice.aspx?id=165262,Community addiction treatment program location documented
+321788748,address_only_reused,NB08,https://dnssab.ca/housing-services/cold-weather-response/,Shelter operator is Crisis Centre North Bay not NBRHC; coordinates reused by address only; original MH program unresolved
+321786966,unresolved,,,No confirmed current named program at this source address in first-pass review
+321786961,site_documented,NB01,https://nbrhc.on.ca/about-nbrhc/facilities/,Hospital campus services confirmed; source point is not entrance
+321786962,site_documented,NB02,https://nbrhc.on.ca/programs-services/mental-health-programs-services/mental-health-addictions/outpatient-mental-health-clinic/,Outpatient and RAAM contact site; not current withdrawal location
+321786967,unresolved,,,No confirmed current named program at this source address in first-pass review
+321786522,site_documented,NB07,https://nbifc.org/programs/the-aboriginal-drug-alcohol-program/,Provider program confirmed; confirm individual service delivery entrance
